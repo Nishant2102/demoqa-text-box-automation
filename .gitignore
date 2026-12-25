@@ -1,0 +1,16 @@
+*.class
+*.war
+*.exe
+*.o
+target/
+build/
+bin/
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+*.log
