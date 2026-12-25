@@ -1,13 +1,7 @@
-# DemoQA form automation
+# DemoQA text box test
 
-This Selenium and JUnit 5 test fills the DemoQA text box form in Chrome, submits it and checks the displayed values.
+I used Selenium and JUnit 5 to fill in the [DemoQA form](https://demoqa.com/text-box) and check the submitted values. The test scrolls to the submit button, waits for the result and checks the name, email and both addresses.
 
-Use JDK 17, Maven and Chrome. The test needs network access to the practice site and may download a matching driver.
+With Chrome, JDK 17 and Maven installed, run `mvn test`. For a headless run, use `HEADLESS=true mvn test`.
 
-```bash
-mvn test
-# For a machine without a display
-HEADLESS=true mvn test
-```
-
-Inspect the generated reports in target/surefire-reports/ for failures. Browser or site availability can affect results.
+The test opens the live practice site, so it needs an internet connection. Maven writes failure details to `target/surefire-reports/`.
